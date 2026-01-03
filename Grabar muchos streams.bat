@@ -45,7 +45,7 @@ if "%M3U8_URL%"=="" (
 
 set /p OUTPUT_NAME=Nombre del archivo (sin espacios): 
 
-set OUTPUT_FILE=%OUTPUT_DIR%\%OUTPUT_NAME%.mp4
+set OUTPUT_FILE=%OUTPUT_DIR%\%OUTPUT_NAME%.ts
 set RECORD_SCRIPT=%BASE_DIR%\_record_%OUTPUT_NAME%.bat
 set LOG_FILE=%LOG_DIR%\%OUTPUT_NAME%.log
 set TASK_NAME=Grabacion_M3U8_%OUTPUT_NAME%
@@ -79,4 +79,5 @@ echo ================================
 echo.
 
 pause
+
 
